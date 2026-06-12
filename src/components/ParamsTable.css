@@ -1,0 +1,61 @@
+.params-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  font-size: 12.5px;
+}
+
+.params-table th {
+  text-align: left;
+  padding: 9px 14px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  background: var(--surface2);
+  border-bottom: 1px solid var(--border);
+}
+
+.params-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+
+.params-table tr:last-child td { border-bottom: none; }
+.params-table tr:hover td { background: rgba(255,255,255,0.015); }
+
+.param-name {
+  font-family: var(--mono);
+  font-size: 11.5px;
+  color: var(--teal) !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+.type-badge {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--purple);
+  background: var(--purple-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.req-badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.req-yes { background: var(--red-bg);    color: var(--red); }
+.req-no  { background: var(--surface2);  color: var(--text-dim); }
+
+.param-desc { color: var(--text-muted); line-height: 1.5; }
